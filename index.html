@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unio | Petra Pervan, psihologinja</title>
-<meta name="description" content="Petra Pervan, psihologinja i edukantica bihevioralno-kognitivnih terapija. Psihološko savjetovanje za mlade i odrasle, profesionalna orijentacija i psihoedukativne radionice.">
+<meta name="description" content="Psihološko savjetovanje za adolescente i odrasle, profesionalno usmjeravanje i psihoedukativne radionice. Petra Pervan, psihologinja i edukantica bihevioralno-kognitivnih terapija.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hr_HR">
 <meta property="og:title" content="Unio | Petra Pervan, psihologinja">
-<meta property="og:description" content="Psihologinja i edukantica bihevioralno-kognitivnih terapija. Psihološko savjetovanje za mlade i odrasle, profesionalna orijentacija i psihoedukativne radionice.">
+<meta property="og:description" content="Psihološko savjetovanje za adolescente i odrasle, profesionalno usmjeravanje i psihoedukativne radionice. Petra Pervan, psihologinja i edukantica bihevioralno-kognitivnih terapija.">
 <meta property="og:image" content="https://static.wixstatic.com/media/0ebc1d_2a0f4acb090a40b782c2ac2f055cff48~mv2.jpg/v1/fill/w_720,h_960,al_c,q_85/0ebc1d_2a0f4acb090a40b782c2ac2f055cff48~mv2.jpg">
 <meta name="theme-color" content="#EEF1FD">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='33' fill='%237650D0'/%3E%3Ccircle cx='46' cy='46' r='24' fill='%23D45E95'/%3E%3Ccircle cx='41' cy='41' r='15' fill='%23ffffff'/%3E%3Ccircle cx='50' cy='50' r='42.5' fill='none' stroke='%233355D1' stroke-width='15'/%3E%3C/svg%3E">
@@ -27,12 +27,9 @@
   --rub: #DCE2F7;
   --sedef: #C3CCF5;
 }
-
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
-}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   margin: 0;
   background: var(--magla);
@@ -40,357 +37,225 @@ body {
   font-family: 'Urbanist', system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-size: 18px;
   line-height: 1.65;
-  font-weight: 400;
 }
 img { max-width: 100%; display: block; }
 a { color: var(--kobalt); }
-:focus-visible {
-  outline: 3px solid var(--orhideja);
-  outline-offset: 3px;
-  border-radius: 6px;
-}
-section[id] { scroll-margin-top: 88px; }
-
-.omot {
-  width: 100%;
-  max-width: 1160px;
-  margin-inline: auto;
-  padding-inline: 24px;
-}
-
+:focus-visible { outline: 3px solid var(--orhideja); outline-offset: 3px; border-radius: 6px; }
+section[id], [id].sidro { scroll-margin-top: 88px; }
+.omot { width: 100%; max-width: 1160px; margin-inline: auto; padding-inline: 24px; }
 .preskoci {
-  position: absolute;
-  left: 16px;
-  top: -64px;
-  z-index: 100;
-  padding: 10px 18px;
-  border-radius: 999px;
-  background: var(--duboki-kobalt);
-  color: var(--biser);
-  font-weight: 600;
-  text-decoration: none;
+  position: absolute; left: 16px; top: -64px; z-index: 100;
+  padding: 10px 18px; border-radius: 999px;
+  background: var(--duboki-kobalt); color: var(--biser); font-weight: 600; text-decoration: none;
 }
 .preskoci:focus { top: 12px; }
 
 /* Logotip */
 .logo {
-  display: inline-flex;
-  align-items: baseline;
-  font-size: 36px;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.02em;
-  color: var(--kobalt);
-  text-decoration: none;
+  display: inline-flex; align-items: baseline;
+  font-size: 36px; font-weight: 600; line-height: 1; letter-spacing: -0.02em;
+  color: var(--kobalt); text-decoration: none;
 }
-.logo-o {
-  flex: none;
-  width: 0.54em;
-  height: 0.54em;
-  margin-left: 0.03em;
-}
+.logo-o { flex: none; width: 0.54em; height: 0.54em; margin-left: 0.03em; }
 
 /* Zaglavlje */
 .zaglavlje {
-  position: sticky;
-  top: 0;
-  z-index: 50;
+  position: sticky; top: 0; z-index: 50;
   background: rgba(238, 241, 253, 0.92);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--rub);
 }
 .zaglavlje-red {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 24px;
-  min-height: 76px;
-  padding-block: 12px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 24px; min-height: 76px; padding-block: 12px;
 }
-.navigacija ul {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
+.navigacija ul { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
 .navigacija a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border-radius: 999px;
-  color: var(--duboki-kobalt);
-  font-size: 17px;
-  font-weight: 500;
-  text-decoration: none;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  color: var(--duboki-kobalt); font-size: 17px; font-weight: 500; text-decoration: none;
 }
-.navigacija a:hover { background: var(--biser); }
+.navigacija a:hover, .navigacija a[aria-current="page"] { background: var(--biser); }
 
-/* Gumbi */
+/* Gumbi i poveznice */
 .gumb {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 52px;
-  padding: 0 28px;
-  border: 2px solid var(--kobalt);
-  border-radius: 999px;
-  background: var(--kobalt);
-  color: var(--biser);
-  font-size: 18px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 52px; padding: 0 28px; border: 2px solid var(--kobalt); border-radius: 999px;
+  background: var(--kobalt); color: var(--biser);
+  font: inherit; font-size: 18px; font-weight: 600; text-decoration: none; cursor: pointer;
 }
-.gumb:hover {
-  background: var(--duboki-kobalt);
-  border-color: var(--duboki-kobalt);
-}
-.gumb-obrub {
-  background: transparent;
-  color: var(--kobalt);
-}
-.gumb-obrub:hover {
-  background: var(--biser);
-  border-color: var(--kobalt);
-  color: var(--duboki-kobalt);
-}
-.navigacija .gumb-mali {
-  min-height: 44px;
-  margin-left: 4px;
-  padding: 0 22px;
-  color: var(--biser);
-}
+.gumb:hover { background: var(--duboki-kobalt); border-color: var(--duboki-kobalt); }
+.gumb-obrub { background: transparent; color: var(--kobalt); }
+.gumb-obrub:hover { background: var(--biser); border-color: var(--kobalt); color: var(--duboki-kobalt); }
+.navigacija .gumb-mali { min-height: 44px; margin-left: 4px; padding: 0 22px; color: var(--biser); }
+.kontakt-mobitel { display: none; }
 .navigacija .gumb-mali:hover { background: var(--duboki-kobalt); }
+.poveznica {
+  font-weight: 600; color: var(--kobalt);
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.22em;
+  text-decoration-color: var(--sedef);
+}
+.poveznica:hover { text-decoration-color: var(--kobalt); }
+@media (prefers-reduced-motion: no-preference) {
+  .gumb, .navigacija a { transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+}
 
 /* Uvod */
-.uvod {
-  padding-block: clamp(48px, 7vw, 96px) clamp(64px, 9vw, 120px);
+.uvod { padding-block: clamp(48px, 7vw, 96px) clamp(64px, 9vw, 120px); }
+.uvod-mreza { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(40px, 6vw, 88px); align-items: center; }
+.uvod-ime {
+  margin: 0 0 18px; font-size: clamp(46px, 6.2vw, 80px); line-height: 0.98;
+  letter-spacing: -0.035em; color: var(--duboki-kobalt);
 }
-.uvod-mreza {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(40px, 6vw, 88px);
-  align-items: center;
+.uvod-ime span { color: var(--kobalt); }
+.uvod-ime::after {
+  content: ""; display: block; width: 76px; height: 6px; margin-top: 22px;
+  border-radius: 999px; background: linear-gradient(90deg, var(--ametist), var(--orhideja));
 }
+.potpis { margin: 0 0 16px; font-size: 18px; font-weight: 600; color: var(--plavi-tekst); }
 h1 {
-  margin: 0;
-  font-size: clamp(48px, 7vw, 88px);
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.03em;
-  color: var(--duboki-kobalt);
-  text-wrap: balance;
+  margin: 0; font-size: clamp(40px, 5.4vw, 68px); font-weight: 600; line-height: 1.05;
+  letter-spacing: -0.025em; color: var(--duboki-kobalt); text-wrap: balance;
 }
-.uloga {
-  margin: 20px 0 0;
-  max-width: 28ch;
-  font-size: clamp(21px, 2.3vw, 27px);
-  font-weight: 500;
-  line-height: 1.35;
-  color: var(--kobalt);
+h1.naslov-usluge {
+  max-width: 24ch; font-size: clamp(30px, 3.7vw, 48px); line-height: 1.16;
+  letter-spacing: -0.02em; color: var(--kobalt);
 }
-.uvod-opis {
-  margin: 24px 0 0;
-  max-width: 46ch;
-  color: var(--plavi-tekst);
-}
-.gumbi {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 36px;
-}
-.portret {
-  position: relative;
-  justify-self: end;
-  width: min(100%, 460px);
-  margin: 0;
-}
+.uvod-opis { margin: 22px 0 0; max-width: 50ch; color: var(--plavi-tekst); }
+.gumbi { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.portret { position: relative; justify-self: end; width: min(100%, 420px); margin: 0; }
 .portret-okvir {
-  aspect-ratio: 1 / 1;
-  overflow: hidden;
-  border: clamp(12px, 1.8vw, 20px) solid var(--kobalt);
-  border-radius: 50%;
-  background: var(--biser);
+  aspect-ratio: 1 / 1; overflow: hidden; border: clamp(12px, 1.8vw, 20px) solid var(--kobalt);
+  border-radius: 50%; background: var(--biser);
 }
-.portret-okvir img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 18%;
-}
-.portret-biser {
-  position: absolute;
-  left: -2%;
-  bottom: 2%;
-  width: 25%;
-  height: 25%;
-}
+.portret-okvir img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.portret-biser { position: absolute; left: -2%; bottom: 2%; width: 25%; height: 25%; }
 
 /* Odjeljci */
 .pojas-bijeli { background: var(--biser); }
 .odjeljak { padding-block: clamp(64px, 9vw, 112px); }
-.pojas-bijeli .odjeljak + .odjeljak { padding-top: 0; }
-.dvostupac {
-  display: grid;
-  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
-  gap: 24px clamp(32px, 5vw, 72px);
-  align-items: start;
-}
 h2 {
-  margin: 0;
-  font-size: clamp(34px, 4vw, 48px);
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  color: var(--kobalt);
-  text-wrap: balance;
+  margin: 0; font-size: clamp(32px, 3.8vw, 46px); font-weight: 600; line-height: 1.08;
+  letter-spacing: -0.02em; color: var(--kobalt); text-wrap: balance;
 }
-.tekst p {
-  margin: 0;
-  max-width: 62ch;
+h3 { margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25; color: var(--duboki-kobalt); }
+.uvodnik { margin: 16px 0 0; max-width: 60ch; color: var(--plavi-tekst); }
+.zaglavlje-odjeljka { max-width: 760px; margin-bottom: clamp(32px, 4vw, 48px); }
+.dvostupac {
+  display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px clamp(32px, 5vw, 72px); align-items: start;
 }
-.tekst p + p { margin-top: 20px; }
-.tekst .istaknuto {
-  max-width: 32ch;
-  font-size: clamp(23px, 2.5vw, 31px);
-  font-weight: 500;
-  line-height: 1.35;
-  color: var(--duboki-kobalt);
-}
+.tekst p { margin: 0; max-width: 62ch; }
+.tekst p + p { margin-top: 18px; }
+.tekst .istaknuto { max-width: 34ch; font-size: clamp(23px, 2.5vw, 30px); font-weight: 500; line-height: 1.35; }
+.tekst h3 { margin: 44px 0 10px; }
+.tekst .poveznica-red { margin-top: 28px; }
 
-h3 {
-  margin: 0;
-  font-size: 26px;
-  font-weight: 600;
-  line-height: 1.25;
-  color: var(--duboki-kobalt);
-}
+/* Prepoznaješ li se */
+.situacije { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.situacija { padding: 28px 28px 32px; border-radius: 24px; background: var(--magla); }
+.situacija svg { display: block; width: 40px; height: 40px; margin-bottom: 18px; color: var(--kobalt); }
+.situacija p { margin: 10px 0 0; font-size: 17px; line-height: 1.6; }
+.nota { margin: 32px 0 0; max-width: 62ch; color: var(--plavi-tekst); }
+
+/* Usluge */
+.usluga { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 20px; padding-block: 28px; border-top: 1.5px solid var(--sedef); }
+.usluga:first-child { padding-top: 4px; border-top: 0; }
+.usluga:last-child { padding-bottom: 0; }
+.usluga-biser { width: 44px; height: 44px; margin-top: 2px; color: var(--kobalt); }
+.usluga p { margin: 8px 0 0; max-width: 60ch; }
+.uvodnik-stupac { margin: 18px 0 0; max-width: 40ch; color: var(--plavi-tekst); }
 
 /* Zašto Unio */
-.ime {
-  padding-block: clamp(64px, 9vw, 112px);
-  background: var(--duboki-kobalt);
-  color: var(--biser);
-}
-.ime-glava {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 48px);
-  align-items: center;
-}
-.ime-biser {
-  width: clamp(96px, 12vw, 150px);
-  height: clamp(96px, 12vw, 150px);
-  color: var(--biser);
-}
+.ime { padding-block: clamp(64px, 9vw, 112px); background: var(--duboki-kobalt); color: var(--biser); }
+.ime-glava { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.ime-biser { width: clamp(96px, 13vw, 160px); height: clamp(96px, 13vw, 160px); color: var(--biser); }
 .ime h2 { color: var(--biser); }
-.ime p {
-  margin: 16px 0 0;
-  max-width: 56ch;
-  font-size: clamp(18px, 1.8vw, 21px);
-  line-height: 1.6;
-  color: #DCE3FB;
-}
-.znacenja {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 32px;
-  margin-top: clamp(40px, 5vw, 64px);
-}
-.znacenje {
-  padding: 28px 30px 32px;
-  border-radius: 28px;
-  color: var(--duboki-kobalt);
-  transform: rotate(var(--nagib, 0deg));
-}
+.ime .moto { margin: 14px 0 0; font-size: clamp(22px, 2.4vw, 28px); font-weight: 500; line-height: 1.35; color: var(--biser); }
+.ime p { margin: 16px 0 0; max-width: 60ch; font-size: clamp(18px, 1.7vw, 20px); line-height: 1.6; color: #DCE3FB; }
+.ime .poveznica { color: var(--biser); text-decoration-color: rgba(255, 255, 255, 0.45); }
+.ime .poveznica:hover { text-decoration-color: var(--biser); }
+.znacenja { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin-top: clamp(40px, 5vw, 64px); }
+.znacenje { padding: 28px 30px 32px; border-radius: 28px; color: var(--duboki-kobalt); transform: rotate(var(--nagib, 0deg)); }
 .znacenje-jedinstvo { background: #DCE4FB; --nagib: -1.4deg; }
 .znacenje-spajanje { background: #E7DFFB; --nagib: 1.1deg; }
 .znacenje-biser { background: #FFFFFF; --nagib: 0.9deg; }
 .znacenje-luk { background: #FBDDE8; --nagib: -1.1deg; }
-.znacenje svg {
-  display: block;
-  width: 76px;
-  height: 76px;
-  margin-bottom: 14px;
+.znacenje svg { display: block; width: 76px; height: 76px; margin-bottom: 14px; color: var(--duboki-kobalt); }
+.ime .znacenje h3 { font-size: 22px; color: var(--duboki-kobalt); }
+.ime .znacenje p { margin-top: 8px; max-width: none; font-size: 17px; color: var(--duboki-kobalt); }
+
+/* Česta pitanja */
+.pitanja details { border-top: 1.5px solid var(--rub); }
+.pitanja details:last-child { border-bottom: 1.5px solid var(--rub); }
+.pitanja summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 64px; padding: 14px 0; cursor: pointer; list-style: none;
+  font-size: 20px; font-weight: 600; line-height: 1.35; color: var(--duboki-kobalt);
 }
-.ime .znacenje h3 {
-  margin: 0;
-  font-size: 22px;
-  color: var(--duboki-kobalt);
-}
-.ime .znacenje p {
-  margin-top: 8px;
-  max-width: none;
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--duboki-kobalt);
-}
+.pitanja summary::-webkit-details-marker { display: none; }
+.pitanja summary::after { content: "+"; flex: none; font-size: 30px; font-weight: 500; line-height: 1; color: var(--kobalt); }
+.pitanja details[open] summary::after { content: "\2212"; }
+.odgovor { padding-bottom: 22px; }
+.odgovor p { margin: 0; max-width: 62ch; }
+.odgovor p + p { margin-top: 12px; }
+.popuni { padding: 0 4px; border-radius: 4px; background: #FFF1B8; }
 
 /* Kontakt */
-.kontakt p {
-  margin: 0;
-  max-width: 52ch;
+.izravno { display: grid; gap: 10px; margin: 26px 0 0; padding: 0; list-style: none; }
+.izravno li { display: flex; align-items: center; gap: 10px; }
+.izravno svg { flex: none; width: 20px; height: 20px; color: var(--kobalt); }
+.izravno a { font-weight: 600; color: var(--duboki-kobalt); text-decoration-color: var(--sedef); text-underline-offset: 0.2em; }
+.obrazac { display: grid; gap: 22px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: var(--biser); }
+.polje label, .polje legend { display: block; margin: 0 0 8px; padding: 0; font-size: 16px; font-weight: 600; color: var(--duboki-kobalt); }
+.polje input[type="text"], .polje select {
+  width: 100%; min-height: 50px; padding: 10px 14px; border: 1.5px solid var(--sedef); border-radius: 12px;
+  background: var(--biser); color: var(--duboki-kobalt); font: inherit; font-size: 17px;
 }
-.email {
-  display: inline-block;
-  margin-top: 10px;
-  font-size: clamp(21px, 2.4vw, 30px);
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  color: var(--kobalt);
-  text-decoration: underline;
-  text-decoration-color: var(--sedef);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.18em;
-  overflow-wrap: anywhere;
+.polje input[type="text"]:focus-visible, .polje select:focus-visible { border-color: var(--kobalt); }
+fieldset.polje { margin: 0; padding: 0; border: 0; min-width: 0; }
+.izbori { display: flex; flex-wrap: wrap; gap: 10px; }
+.izbor { position: relative; }
+.izbor input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.izbor label {
+  display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0 18px;
+  border: 1.5px solid var(--sedef); border-radius: 999px; font-size: 17px; font-weight: 500; color: var(--duboki-kobalt); cursor: pointer;
 }
-.email:hover { text-decoration-color: var(--orhideja); }
+.izbor input:checked + label { background: var(--kobalt); border-color: var(--kobalt); color: var(--biser); }
+.izbor input:focus-visible + label { outline: 3px solid var(--orhideja); outline-offset: 3px; }
+.mala { margin: 0; font-size: 15px; line-height: 1.55; color: var(--plavi-tekst); }
+.hitno { margin: 0; padding: 14px 16px; border-radius: 14px; background: var(--magla); font-size: 15px; line-height: 1.55; color: var(--duboki-kobalt); }
+.hitno a { color: var(--duboki-kobalt); font-weight: 600; }
+
+/* Završni poziv */
+.poziv { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.poziv p { margin: 10px 0 0; max-width: 52ch; color: var(--plavi-tekst); }
 
 /* Podnožje */
-.podnozje {
-  padding-block: 32px;
-  border-top: 1px solid var(--rub);
-}
-.podnozje-red {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px 32px;
-}
+.podnozje { padding-block: 32px; border-top: 1px solid var(--rub); }
+.podnozje-red { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
 .podnozje .logo { font-size: 28px; }
-.podnozje p {
-  margin: 0;
-  font-size: 16px;
-  color: var(--plavi-tekst);
-}
-
-.tekst h3 { margin: 44px 0 10px; }
+.podnozje ul { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; list-style: none; font-size: 16px; }
+.podnozje a { color: var(--plavi-tekst); }
+.podnozje p { margin: 0; font-size: 15px; color: var(--plavi-tekst); }
 
 @media (max-width: 860px) {
-  .uvod-mreza,
-  .dvostupac { grid-template-columns: minmax(0, 1fr); }
-  .portret {
-    justify-self: start;
-    width: min(100%, 340px);
-  }
+  .uvod-mreza, .dvostupac, .situacije { grid-template-columns: minmax(0, 1fr); }
+  .portret { justify-self: start; width: min(100%, 320px); }
 }
 @media (max-width: 640px) {
   .omot { padding-inline: 16px; }
   .logo { font-size: 32px; }
+  .navigacija { order: 3; width: 100%; }
+  .navigacija ul { justify-content: space-between; gap: 0; margin-inline: -10px; }
   .navigacija a { padding: 0 10px; font-size: 15px; }
-  .navigacija .gumb-mali { margin-left: 2px; padding: 0 16px; }
+  .navigacija li:last-child { display: none; }
+  .kontakt-mobitel { display: inline-flex; min-height: 44px; padding: 0 20px; font-size: 15px; }
   .zaglavlje-red { min-height: 64px; }
   .gumbi .gumb { flex: 1 1 100%; }
-  h3 { font-size: 23px; }
+  .usluga { grid-template-columns: 32px minmax(0, 1fr); gap: 14px; }
+  .usluga-biser { width: 32px; height: 32px; margin-top: 0; }
+  h3 { font-size: 21px; }
+  .pitanja summary { font-size: 18px; }
   .ime-glava { grid-template-columns: minmax(0, 1fr); }
   .ime-biser { width: 88px; height: 88px; }
   .znacenja { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -399,7 +264,6 @@ h3 {
 </style>
 </head>
 <body>
-
 <svg aria-hidden="true" focusable="false" style="position: absolute; width: 0; height: 0; overflow: hidden;">
   <symbol id="biser" viewBox="0 0 100 100">
     <circle cx="50" cy="50" r="33" fill="#7650D0"/>
@@ -414,18 +278,19 @@ h3 {
     <circle cx="39" cy="39" r="19" fill="#FFFFFF"/>
   </symbol>
 </svg>
-
 <a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
 
 <header class="zaglavlje">
   <div class="omot zaglavlje-red">
-    <a class="logo" href="#vrh" aria-label="Unio, na vrh stranice">
-      <span aria-hidden="true">uni</span><svg class="logo-o" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
-    </a>
+    <a class="logo" href="#vrh" aria-label="Unio, početna stranica"><span aria-hidden="true">uni</span><svg class="logo-o" aria-hidden="true" focusable="false"><use href="#biser"/></svg></a>
+    <a class="gumb gumb-mali kontakt-mobitel" href="index.html#kontakt">Kontakt</a>
     <nav class="navigacija" aria-label="Glavna navigacija">
       <ul>
-        <li><a href="#o-meni">O meni</a></li>
-        <li><a class="gumb gumb-mali" href="#kontakt">Kontakt</a></li>
+        <li><a href="index.html#usluge">Usluge</a></li>
+        <li><a href="index.html#kako-radim">Kako radim</a></li>
+        <li><a href="o-meni.html">O meni</a></li>
+        <li><a href="index.html#pitanja">Pitanja</a></li>
+        <li><a class="gumb gumb-mali" href="index.html#kontakt">Kontakt</a></li>
       </ul>
     </nav>
   </div>
@@ -436,12 +301,13 @@ h3 {
   <section class="uvod" id="vrh" aria-labelledby="naslov">
     <div class="omot uvod-mreza">
       <div>
-        <h1 id="naslov">Petra Pervan</h1>
-        <p class="uloga">Psihologinja i edukantica bihevioralno-kognitivnih terapija</p>
-        <p class="uvod-opis">Psihološko savjetovanje za mlade i odrasle, profesionalna orijentacija i psihoedukativne radionice.</p>
+        <h1 class="uvod-ime">Petra <span>Pervan</span></h1>
+        <p class="potpis">Psihologinja i edukantica bihevioralno-kognitivnih terapija</p>
+        <p id="naslov" class="uvod-opis">Psihološko savjetovanje za adolescente i odrasle, profesionalno usmjeravanje i psihoedukativne radionice.</p>
+        <p class="uvod-opis">Ponekad nam je potreban razgovor kako bismo bolje razumjeli što proživljavamo, pronašli novu perspektivu i napravili korak prema promjeni.</p>
         <div class="gumbi">
-          <a class="gumb" href="mailto:petra.pervan@proton.me">Pošaljite e-mail</a>
-          <a class="gumb gumb-obrub" href="#o-meni">Više o meni</a>
+          <a class="gumb" href="#usluge">Upoznaj mogućnosti savjetovanja</a>
+          <a class="gumb gumb-obrub" href="#kontakt">Javi mi se</a>
         </div>
       </div>
       <figure class="portret">
@@ -453,95 +319,182 @@ h3 {
     </div>
   </section>
 
-  <div class="pojas-bijeli">
-    <section class="odjeljak" id="o-meni" aria-labelledby="o-meni-naslov">
-      <div class="omot dvostupac">
-        <h2 id="o-meni-naslov">O meni</h2>
-        <div class="tekst">
-          <p class="istaknuto">Ja sam Petra Pervan, psihologinja i edukantica bihevioralno-kognitivnih terapija.</p>
-          <p>Kao supruga i majka iz vlastitog iskustva znam koliko su bliski odnosi važni, ali i koliko znaju biti zahtjevni. U svom radu nastojim stvoriti sigurno i podržavajuće okruženje u kojem mladi i odrasli mogu, uz podršku i vodstvo, istražiti svoje misli, emocije te ponašanja prema sebi i drugima.</p>
-          <h3>Radno iskustvo</h3>
-          <p>Od 2018. radim kao školska psihologinja, najprije u Srednjoj školi Jastrebarsko i Gimnaziji Marul, a od 2020. u zagrebačkoj V. gimnaziji. Radim psihološko savjetovanje učenika, roditelja i nastavnika, vodim školski preventivni program i profesionalno usmjeravanje te organiziram edukacije za nastavnike. Na Hrabrom telefonu stjecala sam savjetodavno iskustvo kao volonterka savjetodavne linije tijekom studija te kasnije kao vanjska suradnica u obiteljskom savjetovalištu Snaga obitelji.</p>
-          <h3>Obrazovanje</h3>
-          <p>Psihologiju sam studirala na Filozofskom fakultetu Sveučilišta u Zagrebu, gdje sam 2018. završila diplomski studij i uz njega stekla pedagoške kompetencije u Centru za obrazovanje nastavnika. Trenutno se educiram iz bihevioralno-kognitivnih terapija u Hrvatskom udruženju za bihevioralno-kognitivne terapije (HUBIKOT).</p>
-          <h3>Dodatne edukacije</h3>
-          <p>Kao školska psihologinja pohađala sam kolegij „Psihološka procjena i prevencija psihičkih smetnji u školskom kontekstu“, koji se u sklopu sveučilišnog specijalističkog studija kliničke psihologije nudi i školskim psiholozima. Osposobljena sam i kao trenerica programa TeenCAP za prevenciju nasilja nad djecom i među njima. U naprednoj razini programa PoMoZi Da dodatno sam uvježbala prepoznavanje teškoća mentalnog zdravlja i pružanje prve psihološke pomoći u razgovoru s mladima. Na međunarodnom usavršavanju Familylab „Od poslušnosti do odgovornosti“ bavila sam se odnosom odraslih i djece koji počiva na ravnopravnom dostojanstvu, u kojem roditelj i dijete jednako zaslužuju poštovanje, a odrasli preuzimaju odgovornost za kvalitetu odnosa. Znanja sam nadopunila i edukacijama iz mindfulnessa u dječjoj i adolescentskoj dobi, motivacijskog intervjua, kreativnih tehnika te profesionalnog usmjeravanja.</p>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section class="ime" aria-labelledby="ime-naslov">
+  <section class="odjeljak pojas-bijeli" id="situacije" aria-labelledby="situacije-naslov">
     <div class="omot">
-      <div class="ime-glava">
-        <svg class="ime-biser" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
-        <div>
-          <h2 id="ime-naslov">Zašto Unio?</h2>
-          <p>Latinska riječ ūniō izvedena je iz riječi ūnus, što znači „jedan“. Iz tog jednog korijena razvila su se četiri značenja, a svako od njih važno je u psihološkom i psihoterapijskom radu.</p>
-        </div>
+      <div class="zaglavlje-odjeljka">
+        <h2 id="situacije-naslov">Prepoznaješ li se?</h2>
+        <p class="uvodnik">Ne moraš imati ozbiljan problem da bi se javio ili javila psihologu. Ponekad je dovoljno osjetiti da ti treba netko s kim ćeš razgovarati.</p>
       </div>
-      <div class="znacenja">
-        <article class="znacenje znacenje-jedinstvo">
-          <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <defs><clipPath id="unio-presjek"><circle cx="30" cy="40" r="20"/></clipPath></defs>
-            <circle cx="30" cy="40" r="20" fill="#3355D1"/>
-            <circle cx="50" cy="40" r="20" fill="#D45E95"/>
-            <circle cx="50" cy="40" r="20" fill="#7650D0" clip-path="url(#unio-presjek)"/>
-            <circle cx="23" cy="33" r="4" fill="#FFFFFF"/>
-            <circle cx="57" cy="33" r="4" fill="#FFFFFF"/>
-          </svg>
-          <h3>Jedinstvo i zajedništvo</h3>
-          <p>Kao imenica, ūniō označava jedinstvo i zajedništvo. Odnos povjerenja i suradnje temelj je svake promjene.</p>
+      <div class="situacije">
+        <article class="situacija">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
+          <h3>Kad ti svakodnevica postane zahtjevna</h3>
+          <p>Stres, tjeskoba, preopterećenost, samokritičnost, teškoće u odnosima i životne promjene.</p>
         </article>
-        <article class="znacenje znacenje-spajanje">
-          <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" stroke-width="5"/>
-            <circle cx="31" cy="34" r="10" fill="#3355D1"/>
-            <circle cx="49" cy="34" r="10" fill="#7650D0"/>
-            <circle cx="40" cy="50" r="10" fill="#D45E95"/>
-            <circle cx="28" cy="31" r="3" fill="#FFFFFF"/>
-            <circle cx="46" cy="31" r="3" fill="#FFFFFF"/>
-            <circle cx="37" cy="47" r="3" fill="#FFFFFF"/>
-          </svg>
-          <h3>Spajanje u cjelinu</h3>
-          <p>Kao glagol (ūniō, ūnīre) znači spojiti više dijelova u jedno. U bihevioralno-kognitivnom pristupu povezujemo misli, emocije i ponašanja i otkrivamo kako jedno utječe na drugo.</p>
+        <article class="situacija">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="11" cy="11" r="5.5"/><circle cx="10" cy="10" r="2"/></svg>
+          <h3>Kad želiš bolje razumjeti sebe</h3>
+          <p>Ponavljajući obrasci ponašanja, osobne granice, emocionalne potrebe, samopouzdanje i samopoštovanje.</p>
         </article>
-        <article class="znacenje znacenje-biser">
-          <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <path d="M12 46 A28 22 0 0 0 68 46" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-            <circle cx="40" cy="44" r="14" fill="#7650D0"/>
-            <circle cx="37" cy="41" r="10" fill="#D45E95"/>
-            <circle cx="34" cy="38" r="5.5" fill="#FFFFFF"/>
-            <path d="M62 6 Q63.2 14.8 72 16 Q63.2 17.2 62 26 Q60.8 17.2 52 16 Q60.8 14.8 62 6 Z" fill="#3355D1"/>
-          </svg>
-          <h3>Jedinstven biser</h3>
-          <p>U klasičnom latinskom ūniō je velik i iznimno vrijedan biser. Biser nastaje kad školjka sloj po sloj obavija ono što joj smeta. Slično tome i teška iskustva uz podršku mogu postati izvor snage.</p>
-        </article>
-        <article class="znacenje znacenje-luk">
-          <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <g transform="translate(0 3)">
-              <path d="M40 12 C44 22 58 28 62 42 C66 58 54 68 40 68 C26 68 14 58 18 42 C22 28 36 22 40 12 Z" fill="#7650D0"/>
-              <path d="M40 12 C44 22 58 28 62 42 C66 58 54 68 40 68 C26 68 14 58 18 42 C22 28 36 22 40 12 Z" fill="#D45E95" transform="translate(40 48) scale(0.74) translate(-40 -48)"/>
-              <path d="M40 12 C44 22 58 28 62 42 C66 58 54 68 40 68 C26 68 14 58 18 42 C22 28 36 22 40 12 Z" fill="#F3B7CC" transform="translate(40 48) scale(0.48) translate(-40 -48)"/>
-              <path d="M40 12 C44 22 58 28 62 42 C66 58 54 68 40 68 C26 68 14 58 18 42 C22 28 36 22 40 12 Z" fill="#FFFFFF" transform="translate(40 48) scale(0.24) translate(-40 -48)"/>
-              <path d="M40 12 C38 7 34 4 29 3 M40 12 C42 6 47 3 52 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <path d="M35 68 L32 74 M40 68 L40 75 M45 68 L48 74" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-            </g>
-          </svg>
-          <h3>Luk i slojevitost</h3>
-          <p>U pučkom latinskom ūniō je glavica luka. Kao što se luk ljušti sloj po sloj, i u radu na sebi se postupno, vlastitim tempom, dolazi do dubljih slojeva. Ponekad i uz pokoju suzu, baš kao kod luka.</p>
+        <article class="situacija">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+          <h3>Kad si mlad/a i pokušavaš pronaći svoj put</h3>
+          <p>Odnosi s vršnjacima, pritisak škole, nesigurnost, slika o sebi, emocije, donošenje odluka i profesionalno usmjeravanje.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="odjeljak kontakt" id="kontakt" aria-labelledby="kontakt-naslov">
+  <section class="odjeljak" id="usluge" aria-labelledby="usluge-naslov">
     <div class="omot dvostupac">
-      <h2 id="kontakt-naslov">Kontakt</h2>
       <div>
-        <p>Za dodatne informacije i rad sa mnom, javite mi se e-mailom.</p>
-        <a class="email" href="mailto:petra.pervan@proton.me">petra.pervan@proton.me</a>
+        <h2 id="usluge-naslov">Što nudim</h2>
+        <p class="uvodnik-stupac">Kroz razgovor, razumijevanje i zajednički rad istražujemo povezanost misli, emocija i ponašanja te razvijamo načine koji mogu pridonijeti kvalitetnijem svakodnevnom životu.</p>
       </div>
+      <div>
+        <article class="usluga">
+          <svg class="usluga-biser" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
+          <div>
+            <h3>Psihološko savjetovanje</h3>
+            <p>Individualni rad s adolescentima i odraslima. Prostor za razumijevanje teškoća, razvoj novih načina suočavanja i promjenu obrazaca koji nam više ne koriste.</p>
+          </div>
+        </article>
+        <article class="usluga">
+          <svg class="usluga-biser" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
+          <div>
+            <h3>Profesionalno usmjeravanje</h3>
+            <p>Upoznavanje vlastitih interesa, sposobnosti i vrijednosti te donošenje informiranijih odluka o obrazovanju i profesionalnom putu.</p>
+          </div>
+        </article>
+        <article class="usluga">
+          <svg class="usluga-biser" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
+          <div>
+            <h3>Radionice i psihoedukacija</h3>
+            <p>Susreti i radionice o mentalnom zdravlju, emocijama, odnosima i osobnom razvoju.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="odjeljak pojas-bijeli" id="kako-radim" aria-labelledby="kako-radim-naslov">
+    <div class="omot dvostupac">
+      <h2 id="kako-radim-naslov">Tko sam i kako radim</h2>
+      <div class="tekst">
+          <p class="istaknuto">Ja sam Petra Pervan, magistra psihologije i edukantica bihevioralno-kognitivnih terapija.</p>
+          <p>Od 2018. godine radim kao psihologinja, a profesionalno iskustvo stjecala sam u školskom sustavu i savjetodavnom radu s mladima, odraslima, roditeljima i stručnjacima.</p>
+          <p>U radu mi je važno stvoriti odnos povjerenja i siguran prostor u kojem osoba može otvoreno govoriti o onome što proživljava, bez straha od osude.</p>
+          <p>Oslanjam se na bihevioralno-kognitivni pristup, koji povezuje naše misli, emocije, tjelesne reakcije i ponašanja. Vjerujem da razumijevanje tih povezanosti može biti važan korak prema promjeni.</p>
+          <p>Ne nudim gotova rješenja, nego suradnju, podršku i stručne alate koji osobi pomažu pronaći vlastiti put.</p>
+          <p class="poveznica-red"><a class="poveznica" href="o-meni.html">Više o mom iskustvu, obrazovanju i značenju imena Unio</a></p>
+        </div>
+    </div>
+  </section>
+
+  <section class="ime" id="unio" aria-labelledby="ime-naslov">
+    <div class="omot ime-glava">
+      <svg class="ime-biser" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
+      <div>
+        <h2 id="ime-naslov">Zašto Unio?</h2>
+        <p class="moto">Jer smo više od svojih pojedinačnih dijelova.</p>
+        <p>Unio dolazi od latinske riječi ūnus, što znači „jedan“. U psihološkom radu povezujemo ono što često doživljavamo odvojeno: misli, emocije, tjelesne reakcije i ponašanja. Pokušavamo razumjeti kako se međusobno oblikuju i utječu na naš svakodnevni život.</p>
+        <p>Vjerujem da promjena ne nastaje preko noći. Ona se gradi postupno, kroz razumijevanje, odnos povjerenja i male korake koje osoba čini vlastitim tempom.</p>
+        <p><a class="poveznica" href="o-meni.html#unio">Što još znači riječ ūniō</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="odjeljak" id="prvi-susret" aria-labelledby="susret-naslov">
+    <div class="omot dvostupac">
+      <h2 id="susret-naslov">Kako izgleda prvi susret?</h2>
+      <div class="tekst">
+        <p class="istaknuto">Prvi susret prilika je da se upoznamo.</p>
+        <p>Razgovarat ćemo o tome što te potaknulo da se javiš i što bi želio ili željela dobiti od savjetovanja.</p>
+        <p>Ne moraš unaprijed znati kako objasniti ono što proživljavaš niti imati jasno definirane ciljeve. Zajedno ćemo istražiti što ti je potrebno i dogovoriti smjer daljnjeg rada.</p>
+        <p>Savjetovanje se odvija u atmosferi poštovanja, povjerenja i bez osuđivanja.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="odjeljak pojas-bijeli" id="pitanja" aria-labelledby="pitanja-naslov">
+    <div class="omot dvostupac">
+      <h2 id="pitanja-naslov">Česta pitanja</h2>
+      <div class="pitanja">
+        <details>
+          <summary>Kako izgleda prvi razgovor?</summary>
+          <div class="odgovor">
+            <p>Prvi razgovor služi tome da se upoznamo i zajedno vidimo što ti je potrebno. Ne moraš se pripremati niti znati odmah sve objasniti. Više o tome pročitaj u dijelu <a class="poveznica" href="#prvi-susret">Kako izgleda prvi susret</a>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Moram li dolaziti redovito?</summary>
+          <div class="odgovor">
+            <p>Ritam susreta dogovaramo zajedno, ovisno o tvojim potrebama i mogućnostima. Savjetovanje je dobrovoljno i u svakom trenutku možeš odlučiti napraviti pauzu ili stati.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Mogu li se naručiti na online savjetovanje?</summary>
+          <div class="odgovor">
+            <p>Da, postoji mogućnost online savjetovanja. Kad mi se javiš, dogovorit ćemo oblik rada koji ti najviše odgovara.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Mogu li se javiti ako sam maloljetan ili maloljetna?</summary>
+          <div class="odgovor">
+            <p>Da. Rad s adolescentima važan je dio mog rada. Ako si mlađi ili mlađa od 18 godina, za savjetovanje je u pravilu potrebna suglasnost roditelja ili skrbnika. Kako to izgleda u praksi, objasnit ću ti pri prvom kontaktu.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Hoće li roditelji znati što sam rekao ili rekla?</summary>
+          <div class="odgovor">
+            <p>Ono o čemu razgovaramo ostaje povjerljivo. Roditelji mogu biti uključeni u dogovor o savjetovanju, ali sadržaj naših razgovora ne prenosim bez tvog znanja.</p>
+            <p>Povjerljivost ipak nije apsolutna: ako je ugrožena tvoja ili tuđa sigurnost, dužna sam poduzeti korake da te zaštitim. O granicama povjerljivosti razgovarat ćemo otvoreno već na prvom susretu, da točno znaš što možeš očekivati.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="odjeljak" id="kontakt" aria-labelledby="kontakt-naslov">
+    <div class="omot dvostupac">
+      <div>
+        <h2 id="kontakt-naslov">Javi mi se</h2>
+        <p class="uvodnik-stupac">Za prvi korak dovoljno je nekoliko podataka. Ne moraš opisivati što proživljavaš, o tome ćemo razgovarati kad se upoznamo.</p>
+        <ul class="izravno">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><a href="mailto:petra.pervan@proton.me">petra.pervan@proton.me</a></li>
+        </ul>
+      </div>
+      <form class="obrazac" id="upit" novalidate>
+        <div class="polje">
+          <label for="ime">Ime</label>
+          <input type="text" id="ime" name="ime" autocomplete="given-name" required>
+        </div>
+        <div class="polje">
+          <label for="kontakt-podatak">E-mail ili telefon</label>
+          <input type="text" id="kontakt-podatak" name="kontakt" autocomplete="email" required>
+        </div>
+        <div class="polje">
+          <label for="zanima">Zanima me</label>
+          <select id="zanima" name="zanima">
+            <option>Psihološko savjetovanje</option>
+            <option>Profesionalno usmjeravanje</option>
+            <option>Radionice i psihoedukacija</option>
+            <option>Nešto drugo</option>
+          </select>
+        </div>
+        <fieldset class="polje">
+          <legend>Radije bih</legend>
+          <div class="izbori">
+            <span class="izbor"><input type="radio" id="oblik-uzivo" name="oblik" value="Susret uživo" checked><label for="oblik-uzivo">Uživo</label></span>
+            <span class="izbor"><input type="radio" id="oblik-online" name="oblik" value="Online" ><label for="oblik-online">Online</label></span>
+            <span class="izbor"><input type="radio" id="oblik-svejedno" name="oblik" value="Svejedno mi je"><label for="oblik-svejedno">Svejedno</label></span>
+          </div>
+        </fieldset>
+        <p class="mala" id="upit-poruka" role="status"></p>
+        <div><button class="gumb" type="submit">Pošalji upit</button></div>
+        <p class="mala">Klikom na gumb otvara se tvoj program za e-poštu s pripremljenom porukom, koju samo trebaš poslati. Podaci se ne spremaju na ovoj stranici.</p>
+        <p class="hitno">Obrazac nije namijenjen hitnim situacijama. Ako si u opasnosti ili ti je hitno potrebna pomoć, nazovi <a href="tel:112">112</a>. Anonimnu pomoć u kriznim situacijama i prevenciji suicida pruža Centar za krizna stanja i prevenciju suicida KBC Zagreb, 0–24 h na <a href="tel:+38512376470">01 2376 470</a>. Djeca i mladi mogu se besplatno javiti i Hrabrom telefonu na <a href="tel:116111">116 111</a>.</p>
+      </form>
     </div>
   </section>
 
@@ -549,13 +502,38 @@ h3 {
 
 <footer class="podnozje">
   <div class="omot podnozje-red">
-    <a class="logo" href="#vrh" aria-label="Unio, na vrh stranice">
-      <span aria-hidden="true">uni</span><svg class="logo-o" aria-hidden="true" focusable="false"><use href="#biser"/></svg>
-    </a>
+    <a class="logo" href="#vrh" aria-label="Unio, početna stranica"><span aria-hidden="true">uni</span><svg class="logo-o" aria-hidden="true" focusable="false"><use href="#biser"/></svg></a>
+    <ul>
+      <li><a href="index.html#usluge">Usluge</a></li>
+      <li><a href="index.html#kako-radim">Kako radim</a></li>
+      <li><a href="o-meni.html">O meni</a></li>
+      <li><a href="index.html#pitanja">Česta pitanja</a></li>
+      <li><a href="mailto:petra.pervan@proton.me">petra.pervan@proton.me</a></li>
+    </ul>
     <p>© 2026 Petra Pervan</p>
-    <p><a href="mailto:petra.pervan@proton.me">petra.pervan@proton.me</a></p>
   </div>
 </footer>
-
+<script>
+(function () {
+  var form = document.getElementById('upit');
+  var status = document.getElementById('upit-poruka');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ime = form.ime.value.trim();
+    var kontakt = form.kontakt.value.trim();
+    if (!ime || !kontakt) {
+      status.textContent = 'Upiši ime i e-mail ili broj telefona kako bih ti se mogla javiti.';
+      (ime ? form.kontakt : form.ime).focus();
+      return;
+    }
+    status.textContent = '';
+    var zanima = form.zanima.value;
+    var oblik = form.querySelector('input[name="oblik"]:checked').value;
+    var tijelo = 'Ime: ' + ime + '\nKontakt: ' + kontakt + '\nZanima me: ' + zanima + '\nRadije bih: ' + oblik + '\n';
+    window.location.href = 'mailto:petra.pervan@proton.me?subject=' + encodeURIComponent('Upit za termin: ' + zanima) +
+      '&body=' + encodeURIComponent(tijelo);
+  });
+})();
+</script>
 </body>
 </html>
